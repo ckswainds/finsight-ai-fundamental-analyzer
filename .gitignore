@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Environment
+.env
+.env.*
+
+# VSCode
+.vscode/
+
+# Data
+*.csv
+*.xlsx
+*.db
+
+# Logs
+*.log
+
+# Dash/Plotly
+*.egg-info/
