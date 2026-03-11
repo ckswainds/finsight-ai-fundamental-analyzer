@@ -15,9 +15,12 @@ __pycache__/
 *.csv
 *.xlsx
 *.db
+data/
+notebooks/
 
 # Logs
 *.log
+logs/
 
 # Dash/Plotly
 *.egg-info/
