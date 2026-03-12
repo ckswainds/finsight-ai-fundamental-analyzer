@@ -8,7 +8,7 @@ including balance sheet, cashflow, P&L statements, and company information.
 import yfinance as yf
 import os
 import json
-from config.constants import DATA_DIR
+from config.constants import RAW_DATA_DIR
 from config.logging_config import get_logger
 
 logger = get_logger(__name__)
@@ -36,7 +36,7 @@ class GetData:
         """
         self.ticker = ticker.strip().upper()
         self.stock = yf.Ticker(self.ticker)
-        self.data_dir = DATA_DIR
+        self.data_dir = RAW_DATA_DIR
         os.makedirs(self.data_dir, exist_ok=True)
         logger.info(f"Initialized GetData for ticker: {self.ticker}")
 

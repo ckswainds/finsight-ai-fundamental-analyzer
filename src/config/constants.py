@@ -5,6 +5,8 @@ ROOT_DIR = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__fil
 
 # Data folder paths
 DATA_DIR = os.path.join(ROOT_DIR, "data")
+RAW_DATA_DIR = os.path.join(DATA_DIR, "raw")
+PROCESSED_DATA_DIR = os.path.join(DATA_DIR, "processed")
 NOTEBOOKS_DIR = os.path.join(ROOT_DIR, "notebooks")
 
 # Source directory paths
